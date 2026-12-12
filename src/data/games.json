@@ -3099,6 +3099,22 @@
       "productUrl": "https://store.epicgames.com/es-ES/p/skull-and-bones--deluxe-edition",
       "title": "Skull and Bones Deluxe Edition",
       "gameId": "Skull and Bones Deluxe Edition - 1797523200000"
+    },
+    {
+      "description": "Conviértete en una estrella como las de Hollywood gracias al poderoso rifle Depredador, un pequeño suministro de bombas de tubo y cócteles molotov, y un emblemático atuendo de tipo duro para que no te quede grande el papel.",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4355450/3cc9c5a35b6b44acae2d5f013eca1a38d37e1a30/header.jpg?t=1795568763",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials/?snr=1_7_7_2300_150_1",
+      "title": "Dying Light: The Beast - Action Hero Essentials",
+      "gameId": "Dying Light: The Beast - Action Hero Essentials - undefined"
+    },
+    {
+      "description": "¡Se acerca la actualización final de Hellraid, que trae numerosos ajustes y mejoras a tu experiencia en las mazmorras!",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3",
+      "title": "Dying Light - Hellraid",
+      "gameId": "Dying Light - Hellraid - undefined"
     }
   ]
 }
