@@ -3115,6 +3115,23 @@
       "productUrl": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid/?snr=1_7_7_2300_150_3",
       "title": "Dying Light - Hellraid",
       "gameId": "Dying Light - Hellraid - undefined"
+    },
+    {
+      "description": "My Time at Sandrock",
+      "endDateDiscount": "2026-12-18T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S2_1200x1600-2b9676663f5d2becfd7e343c719e454a",
+      "platform": "Epic Games",
+      "productUrl": "https://store.epicgames.com/es-ES/p/my-time-at-sandrock",
+      "title": "My Time at Sandrock",
+      "gameId": "My Time at Sandrock - 1797609600000"
+    },
+    {
+      "description": "PLEASE NOTE: Train Simulator is not required to play this game.All Aboard the Holiday Express!‘Twas the night before Christmas, when all through the houseNot a creature was stirring, not even a mouse;The stockings were hung by the chimney with careA train shot by as fast as a hare!Get yourself the Richie Rails 'Electric' Holiday Express.",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2",
+      "title": "The Holiday Express",
+      "gameId": "The Holiday Express - undefined"
     }
   ]
 }
