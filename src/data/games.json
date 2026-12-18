@@ -3132,6 +3132,39 @@
       "productUrl": "https://store.steampowered.com/app/222621/The_Holiday_Express/?snr=1_7_7_2300_150_2",
       "title": "The Holiday Express",
       "gameId": "The Holiday Express - undefined"
+    },
+    {
+      "description": "PlateUp!",
+      "endDateDiscount": "2026-12-19T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-sha2v.png",
+      "platform": "Epic Games",
+      "productUrl": "https://store.epicgames.com/es-ES/p/plateup-a99631",
+      "title": "PlateUp!",
+      "gameId": "PlateUp! - 1797696000000"
+    },
+    {
+      "description": "¡Lo mejor en la afición ferroviaria durante más de 15 años! Con todo lo que hay entre locomotoras a vapor históricas, trenes modernos de alta velocidad y de mercancías pesadas, y rutas por todo el mundo, Train Simulator Classic es el simulador hecho por aficionados y para aficionados.",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24010/1323454fa36647dd6ee09f1f05c1e6e0d1d09d92/header.jpg?t=1797530043",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/24010/Train_Simulator_Classic/?snr=1_7_7_2300_150_1",
+      "title": "Train Simulator Classic",
+      "gameId": "Train Simulator Classic - undefined"
+    },
+    {
+      "description": "In Vampire Party, accidents happen while up to 4 players throw rocks at each other.",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797614179",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/5711280/Vampire_Party/?snr=1_7_7_2300_150_3",
+      "title": "Vampire Party",
+      "gameId": "Vampire Party - undefined"
+    },
+    {
+      "description": "Ilumine L.A. y deleite a los viajeros durante las vacaciones con servicios y escenarios adicionales en la San Bernardino Line en Train Sim World®. Suba a bordo de la Metrolink F125, adornada con luces de fiesta para llevar el espíritu de las vacaciones por toda California.",
+      "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+      "platform": "Steam",
+      "productUrl": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack/?snr=1_7_7_2300_150_5",
+      "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+      "gameId": "Train Sim World® 7: Metrolink Holiday Train Pack - undefined"
     }
   ]
 }
