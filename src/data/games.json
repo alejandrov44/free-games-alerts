@@ -3173,6 +3173,15 @@
       "productUrl": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack/?snr=1_7_7_2300_150_3",
       "title": "HITMAN WOA - The Undying Pack",
       "gameId": "HITMAN WOA - The Undying Pack - undefined"
+    },
+    {
+      "description": "1000xRESIST",
+      "endDateDiscount": "2026-12-20T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-14ezl.jpg",
+      "platform": "Epic Games",
+      "productUrl": "https://store.epicgames.com/es-ES/p/1000xresist-fd0537",
+      "title": "1000xRESIST",
+      "gameId": "1000xRESIST - 1797782400000"
     }
   ]
 }
