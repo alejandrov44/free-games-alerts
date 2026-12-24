@@ -3226,6 +3226,15 @@
       "productUrl": "https://store.epicgames.com/es-ES/p/fortune-seller-218103",
       "title": "Fortune Seller",
       "gameId": "Fortune Seller - 1798128000000"
+    },
+    {
+      "description": "Sea of Stars: Sunset Edition",
+      "endDateDiscount": "2026-12-25T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-1wgi1.jpg",
+      "platform": "Epic Games",
+      "productUrl": "https://store.epicgames.com/es-ES/p/sea-of-stars-sunset-edition-c9cf97",
+      "title": "Sea of Stars: Sunset Edition",
+      "gameId": "Sea of Stars: Sunset Edition - 1798214400000"
     }
   ]
 }
