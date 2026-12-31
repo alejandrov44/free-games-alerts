@@ -3289,6 +3289,15 @@
       "productUrl": "https://store.epicgames.com/es-ES/p/another-crabs-treasure-643c46",
       "title": "Another Crab's Treasure",
       "gameId": "Another Crab's Treasure - 1798732800000"
+    },
+    {
+      "description": "PAYDAY 3",
+      "endDateDiscount": "2027-01-07T16:00:00.000Z",
+      "imageUrl": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-1vuqg.jpg",
+      "platform": "Epic Games",
+      "productUrl": "https://store.epicgames.com/es-ES/p/payday-3",
+      "title": "PAYDAY 3",
+      "gameId": "PAYDAY 3 - 1799337600000"
     }
   ]
 }
